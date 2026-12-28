@@ -2240,16 +2240,17 @@ wheels = [
 
 [[package]]
 name = "pypsrp"
-version = "0.9.1"
+version = "0.10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
     { name = "pyspnego" },
     { name = "requests" },
+    { name = "urllib3" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e8/bb/e64c311746a4e6d0a5baea4da826a9d06ea997eed50d3209041722a99dc3/pypsrp-0.9.1.tar.gz", hash = "sha256:3ad41285739d5f8107dd8277ae00e86ee44153aae5e82fb578ac8048307e0d12", size = 399329, upload-time = "2026-03-16T03:47:40.166Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/50/96/db5da58ec3071356a617e2fe87b3227f8f5bbbb89c412671cb7b023ec338/pypsrp-0.10.0.tar.gz", hash = "sha256:7d86b37d3016f65f043a9de14d53433111ad11fcb422f743a10821725edeac36", size = 450514, upload-time = "2026-12-15T01:05:21.434Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d1/6b/441a1ebd4a5975566b0d32be477cd6ec65e3962938e82ed499690ac82e1c/pypsrp-0.9.1-py3-none-any.whl", hash = "sha256:1217b03397589f8e77c98dc9d2a4af2abc34a89ccc15efd4b6758ec76eb1bb7d", size = 92415, upload-time = "2026-03-16T03:47:38.345Z" },
+    { url = "https://files.pythonhosted.org/packages/b0/a9/a4c813dbcffd7ee76888d1fc086a7b75cb76a2f7e4e2dbdd162e4547dc26/pypsrp-0.10.0-py3-none-any.whl", hash = "sha256:390a7a08449e18d27d3a1431fbcebab3d8fd9bf56de09dd5fa6a176075733405", size = 102606, upload-time = "2026-12-15T01:05:20.188Z" },
 ]
 
 [[package]]
